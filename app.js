@@ -40,7 +40,7 @@ function showAssetImage(img, placeholder, label, link, value, loadedLabel='à¸£à¸
   img.onclick = () => openAssetImageModal(value);
   img.src = urls[0];
 }
-const API_URL = 'https://script.google.com/macros/s/AKfycbx_D0_q4I_nRMfxy_z7abun7sWWmGxwRw6tiTslKrb_K4HQOyb75WlfCwwVXjfv5DBWOw/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbysW71GLJpj_SaJdNvUBeHQAKgixy0trjbwqr09klHbqNefQI7HH8fj66pDmh1cnJy9EA/exec';
 
 let allAssets = [];
 let auditedMap = {};
